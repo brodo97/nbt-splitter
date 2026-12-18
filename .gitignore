@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*:Zone.Identifier
+*.nbt
+
+# user data: keep the folders, ignore their contents
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep
